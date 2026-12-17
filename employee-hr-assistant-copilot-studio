@@ -1,0 +1,104 @@
+# Employee HR Assistant – Microsoft Copilot Studio
+
+## Project Overview
+
+Built an AI-powered Employee HR Assistant using Microsoft Copilot Studio. The agent answers employee questions about leave policies, work-from-home guidelines, working hours and HR procedures using a connected knowledge source.
+
+**Platform:** Microsoft Copilot Studio  
+**Agent Type:** Standard  
+**AI Model:** GPT Chat Latest (Nov 2026)  
+**Knowledge Source:** SharePoint  
+**Document Format:** Microsoft Word
+
+## Features
+
+- Answers employee HR policy questions.
+- Retrieves information from connected SharePoint documents.
+- Provides concise and easy-to-understand responses.
+- Directs employees to HR when information is unavailable.
+- Uses source references for answer verification.
+- Does not independently approve or reject leave requests.
+
+## Architecture
+
+```text
+Employee
+   |
+   v
+Employee HR Assistant
+   |
+   v
+Agent Instructions
+   |
+   v
+Conversational Boosting
+   |
+   v
+SharePoint Knowledge Source
+   |
+   v
+HR Policy Handbook
+   |
+   v
+AI-Generated Response
+```
+
+## Knowledge Base
+
+Created a fictional HR policy handbook for testing.
+
+Topics covered:
+
+1. Annual Leave Policy
+2. Work From Home Guidelines
+3. Working Hours and Attendance
+4. Public Holidays
+5. HR Support and Escalation
+
+## Sample Test
+
+**Question:** How many work-from-home days can employees request?
+
+**Agent Response:** Employees may request up to two work-from-home days per week, subject to manager approval and business requirements.
+
+## Technical Challenges and Solutions
+
+**Challenge 1: Knowledge retrieval failure**
+
+- Encountered an `InvalidReferenceError`.
+- The diagnostic identified a missing Knowledge reference in Conversational boosting.
+- Corrected the data source configuration.
+- Verified that the agent could retrieve HR policy information.
+
+**Challenge 2: Long AI-generated responses**
+
+- Customized the generative answer prompt.
+- Restricted responses to two short sentences.
+- Instructed the agent to use only connected HR knowledge.
+
+## Key Learnings
+
+- Creating and configuring AI agents.
+- Writing agent instructions.
+- Connecting SharePoint knowledge sources.
+- Configuring conversational boosting.
+- Customizing generative AI responses.
+- Testing and publishing agents.
+- Troubleshooting knowledge retrieval errors.
+
+## Future Enhancements
+
+- Integrate Power Automate flows.
+- Add secure employee leave-balance retrieval.
+- Integrate with Microsoft Teams.
+- Implement employee authentication.
+- Expand HR knowledge sources.
+
+## Important Note
+
+This project uses fictional HR policy data for learning and demonstration. It does not contain real employee information or represent an official company HR system.
+
+---
+
+**Project:** My First AI Agent  
+**Built with:** Microsoft Copilot Studio
